@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mini Launcher</string>
+    <string name="title">Mini Launcher</string>
+    <string name="subtitle">Choisis une application</string>
+    <string name="browser">Navigateur</string>
+    <string name="roblox">Roblox</string>
+    <string name="chess">Chess.com</string>
+    <string name="whatsapp">WhatsApp</string>
+</resources>
